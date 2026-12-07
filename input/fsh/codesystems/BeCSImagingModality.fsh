@@ -78,3 +78,13 @@ Description: "Imaging modality types for prior imaging requests"
 * #unknown ^designation[=].value = "Onbekend"
 * #unknown ^designation[+].language = #de
 * #unknown ^designation[=].value = "Unbekannt"
+
+* #not-applicable "Not applicable"
+* #not-applicable ^designation[0].language = #en
+* #not-applicable ^designation[=].value = "Not applicable"
+* #not-applicable ^designation[+].language = #fr-BE
+* #not-applicable ^designation[=].value = "Non applicable"
+* #not-applicable ^designation[+].language = #nl-BE
+* #not-applicable ^designation[=].value = "Niet van toepassing"
+* #not-applicable ^designation[+].language = #de
+* #not-applicable ^designation[=].value = "Nicht anwendbar"

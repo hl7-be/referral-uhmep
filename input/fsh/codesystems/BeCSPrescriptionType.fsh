@@ -95,3 +95,10 @@ Description: "Technical types of prescriptions supported by the eReferral system
   * ^designation[=].value = "Diagnostische beeldvorming (Bijlage 82)"
   * ^designation[+].language = #fr-BE
   * ^designation[=].value = "Imagerie Médicale (Annex 82)"
+
+
+* #telemonitoring-chronic-heart-failure "Chronic heart failure telemonitoring"
+  * ^designation[0].language = #nl-BE
+  * ^designation[=].value = "Chronisch hartfalen telemonitoring"
+  * ^designation[+].language = #fr-BE
+  * ^designation[=].value = "Télésurveillance de l'insuffisance cardiaque chronique"
