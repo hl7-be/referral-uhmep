@@ -1,0 +1,3660 @@
+{
+  "date" : "Mon, 07 Dec, 2026 18:42:52 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-be.smals.fhir.drp-fix.json",
+    "size" : 26371,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 256
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 53
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 6407
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 122
+    },
+    {
+      "activity" : "generate2",
+      "start" : 72,
+      "length" : 212
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-annex81-status-reason.json",
+    "size" : 596,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 77
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 17
+    },
+    {
+      "activity" : "generate2",
+      "start" : 72,
+      "length" : 132
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-diabetic-education-type.json",
+    "size" : 5629,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 360
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 152
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-generic-care-types.json",
+    "size" : 3373,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 24
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 46
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 86
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-glycemia-measurement-timing.json",
+    "size" : 1748,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 15
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 37
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 66
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-imaging-modality.json",
+    "size" : 3796,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 147
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 26
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 79
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-imaging-priority.json",
+    "size" : 1110,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 17
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 54
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-note-types.json",
+    "size" : 1668,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 13
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 54
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-prescription-type.json",
+    "size" : 6231,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 31
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 17
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 80
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-pss-indication.json",
+    "size" : 419945,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 43,
+      "length" : 46
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 97
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 7
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 59
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 47,
+      "length" : 288
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 1121
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 66,
+      "length" : 3
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 11
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 391
+    },
+    {
+      "activity" : "generate2",
+      "start" : 73,
+      "length" : 1813
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 114
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-radiology-supporting-info-role.json",
+    "size" : 608,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 79
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-request-track.json",
+    "size" : 1474,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 62
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-cs-session-types.json",
+    "size" : 1308,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 57
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-prescription-status-reason.json",
+    "size" : 941,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 64
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-be-treatment-status-reason.json",
+    "size" : 804,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 71
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/GraphDefinition-full-referral-prescription.json",
+    "size" : 2909,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 53
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 64
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 19
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-be-ns-pss-id.json",
+    "size" : 950,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 51,
+      "length" : 817
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 18
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-be-ns-uhmep-short.json",
+    "size" : 416,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-be-ns-uhmep.json",
+    "size" : 981,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 17
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 13
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/OperationDefinition-be-op-approve-annex81.json",
+    "size" : 1071,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 67
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/OperationDefinition-be-op-reject-annex81.json",
+    "size" : 874,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 12
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Parameters-terminology-expansion.json",
+    "size" : 166,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Questionnaire-be-questionnaire-imaging-attention-conditions.json",
+    "size" : 12901,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 33
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 584
+    },
+    {
+      "activity" : "validate",
+      "start" : 65,
+      "length" : 557
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 18
+    },
+    {
+      "activity" : "generate2",
+      "start" : 75,
+      "length" : 136
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 94,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-BeModelAnnex81.json",
+    "size" : 8447,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 22
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 27
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 155
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 24
+    },
+    {
+      "activity" : "generate2",
+      "start" : 76,
+      "length" : 934
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 122
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-BeModelAssignment.json",
+    "size" : 7057,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 21
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 24
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 139
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 22
+    },
+    {
+      "activity" : "generate2",
+      "start" : 76,
+      "length" : 242
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 57
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-BeModelNursingPrescription.json",
+    "size" : 3175,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 35
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 14
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 47
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 18
+    },
+    {
+      "activity" : "generate2",
+      "start" : 77,
+      "length" : 210
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 44
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-BeModelOrganisationClaim.json",
+    "size" : 3691,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 25
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 77,
+      "length" : 169
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 25
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-BeModelReferralPrescription.json",
+    "size" : 9278,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 20
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 56
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 24
+    },
+    {
+      "activity" : "generate2",
+      "start" : 77,
+      "length" : 243
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 30
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-BeModelTreatmentStatus.json",
+    "size" : 3244,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 133
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 77,
+      "length" : 162
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 26
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-annex-81.json",
+    "size" : 12105,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 17
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 111
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 48,
+      "length" : 267
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 534
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 67,
+      "length" : 118
+    },
+    {
+      "activity" : "generate2",
+      "start" : 77,
+      "length" : 1124
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 294
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 22
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 121,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-codeable-concept.json",
+    "size" : 1349,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 11
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 29
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 79,
+      "length" : 213
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 26
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-feedback-to-prescriber.json",
+    "size" : 2093,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 30
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 79,
+      "length" : 164
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 27
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-latest-end-date.json",
+    "size" : 1450,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 23
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 15
+    },
+    {
+      "activity" : "generate2",
+      "start" : 79,
+      "length" : 154
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-performer-type.json",
+    "size" : 1500,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 21
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 79,
+      "length" : 149
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 22
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-pss-info.json",
+    "size" : 1464,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 9
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 21
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 15
+    },
+    {
+      "activity" : "generate2",
+      "start" : 79,
+      "length" : 136
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-radiology-supporting-info-role.json",
+    "size" : 1335,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 23
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 79,
+      "length" : 142
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-relevant-info.json",
+    "size" : 3407,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 22
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 24
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 82
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 26
+    },
+    {
+      "activity" : "generate2",
+      "start" : 80,
+      "length" : 222
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 42
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-string-date.json",
+    "size" : 1231,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 23
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 80,
+      "length" : 135
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-urgency-justification.json",
+    "size" : 1183,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 28
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 80,
+      "length" : 145
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-ext-validity-period.json",
+    "size" : 1485,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 27
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 31
+    },
+    {
+      "activity" : "generate2",
+      "start" : 80,
+      "length" : 142
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 20
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-imaging-attention-conditions-response.json",
+    "size" : 1100,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 37
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 63
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 28
+    },
+    {
+      "activity" : "generate2",
+      "start" : 80,
+      "length" : 272
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 64
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-organization-task.json",
+    "size" : 3697,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 87
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 28
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 125
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 51
+    },
+    {
+      "activity" : "generate2",
+      "start" : 80,
+      "length" : 518
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 93
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-performer-task.json",
+    "size" : 3975,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 53
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 24
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 136
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 51
+    },
+    {
+      "activity" : "generate2",
+      "start" : 81,
+      "length" : 443
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 70
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 12
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-referral-servicerequest-diagnosticimaging.json",
+    "size" : 12718,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 190
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 73
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 227
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 117
+    },
+    {
+      "activity" : "generate2",
+      "start" : 81,
+      "length" : 1861
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 171
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 94,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 27
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-referral-servicerequest-nursing.json",
+    "size" : 7514,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 69
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 48
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 181
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 95
+    },
+    {
+      "activity" : "generate2",
+      "start" : 83,
+      "length" : 1259
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 114
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 25
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 121,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-referral-servicerequest.json",
+    "size" : 14941,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 12
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 62
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 263
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 84
+    },
+    {
+      "activity" : "generate2",
+      "start" : 85,
+      "length" : 952
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 133
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 108,
+      "length" : 21
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-be-referral-task.json",
+    "size" : 3137,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 45,
+      "length" : 36
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 123
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 46
+    },
+    {
+      "activity" : "generate2",
+      "start" : 86,
+      "length" : 510
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 47
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 10
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-annex81-care-requested.json",
+    "size" : 815,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 49,
+      "length" : 488
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 128
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 86,
+      "length" : 155
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-annex81-medical-problem.json",
+    "size" : 1335,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 125
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 124
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 86,
+      "length" : 136
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-annex81-nursing-diagnosis.json",
+    "size" : 1730,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 62
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 127
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 86,
+      "length" : 139
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-annex81-status-reason.json",
+    "size" : 529,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 86,
+      "length" : 70
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-annex81-technical-type.json",
+    "size" : 664,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 67
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-body-site.json",
+    "size" : 6772,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 69
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 247
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 15
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 159
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-body-topography.json",
+    "size" : 2326,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 120
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 133
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 133
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-categories-of-care.json",
+    "size" : 946,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 59
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 117
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 125
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-diabetes-education-identifier.json",
+    "size" : 1182,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 116
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 121
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 115
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-diagnostic-imaging-indication.json",
+    "size" : 124749,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 16
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 20
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 556
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 156
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 108
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 889
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-diagnostic-imaging-procedure.json",
+    "size" : 50362,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 71
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 257
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 592
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 45
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 414
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 24
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 121,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-education-type-with-trajectory.json",
+    "size" : 1378,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 7
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 66,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 67
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-education-type-without-trajectory.json",
+    "size" : 1025,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 70
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-educator-type.json",
+    "size" : 882,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 59
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 116
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 138
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-glycemia-measurement-time.json",
+    "size" : 554,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 68,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 65
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-imaging-modality.json",
+    "size" : 492,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 64
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-imaging-priority.json",
+    "size" : 492,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 54
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-implant-type.json",
+    "size" : 1384,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 59
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 119
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 135
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-note-type.json",
+    "size" : 510,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 77
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-nursing-care-requested.json",
+    "size" : 1794,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 59
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 119
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 71
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 122
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-nursing-prescription-technical-type.json",
+    "size" : 1524,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 47
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-parameter-type.json",
+    "size" : 2342,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 60
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 121
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 120
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-prescription-status-reason.json",
+    "size" : 550,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 54
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-prescription-type.json",
+    "size" : 597,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 64
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-pss-indication.json",
+    "size" : 525,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 289
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-radiology-supporting-info-role.json",
+    "size" : 490,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 43
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-request-intent.json",
+    "size" : 1269,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 11
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 41
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-request-track.json",
+    "size" : 531,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 42
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-sample-substance-type.json",
+    "size" : 1506,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 59
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 115
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 111
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-session-type-extended.json",
+    "size" : 577,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 46
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-session-type.json",
+    "size" : 677,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 47
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-task-intent.json",
+    "size" : 638,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 45
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 109,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-be-vs-treatment-status-reason.json",
+    "size" : 578,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 69,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 46
+    }]
+  },
+  {
+    "name" : "/input/includes/dmn.css",
+    "size" : 838
+  },
+  {
+    "name" : "/input/includes/dmn2html.xslt",
+    "size" : 6208
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 5496,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1312
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 253,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 4004,
+    "processes" : [{
+      "activity" : "scan",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.xml",
+    "size" : 1793,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 35
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 11687,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140,
+    "processes" : [{
+      "activity" : "scan",
+      "start" : 47,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/readme.md",
+    "size" : 39,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 59,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 1
+    }]
+  }]
+}
