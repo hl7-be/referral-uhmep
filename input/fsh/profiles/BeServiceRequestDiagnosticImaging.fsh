@@ -8,6 +8,7 @@ Description: "The diagnostic imaging profile. Generic version."
 // Contained
 // --------------------------------------------------------
 * contained 0..2
+* contained only Patient or QuestionnaireResponse
 * contained ^slicing.discriminator.type = #type
 * contained ^slicing.discriminator.path = "$this"
 * contained ^slicing.rules = #closed
