@@ -31,7 +31,7 @@ Id: be-annex-81
 * category contains
     discipline 1..1 MS and
     annex81TechnicalType 0..1 MS
-* category[discipline] = $sct#9632001 (exactly)
+* category[discipline] = $sct#9632001
 * category[discipline] ^short = "Category that identifies the type of referral"
 * category[discipline] ^binding.description = "Categories of care that can be prescribed. See [ValueSet](ValueSet-be-vs-categories-of-care.html)."
 * category[annex81TechnicalType] = BeCSPrescriptionType#medication-prefill-preparation-appendix-81 (exactly)

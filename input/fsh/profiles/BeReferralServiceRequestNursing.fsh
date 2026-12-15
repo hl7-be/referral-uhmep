@@ -14,7 +14,7 @@ Description: "The nursing profile, generic version. Please note the nursing refe
 * ^contact[=].telecom.value = "message-structure@ehealth.fgov.be"
 * ^contact[=].telecom.use = #work
 * ^jurisdiction = $jurisdiction#BE "Belgium"
-* category[discipline] = $sct#9632001 (exactly)
+* category[discipline] = $sct#9632001
 * category[prescriptionType] from be-vs-nursing-prescription-technical-type (preferred)
 * category[prescriptionType] ^short = "Technical prescription type for nursing referrals"
 * category[prescriptionType] ^binding.description = "Technical types of nursing prescriptions (e.g., medication prefill, diabetic care education, specimen collection)."

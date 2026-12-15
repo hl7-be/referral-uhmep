@@ -40,8 +40,7 @@ Description: "The diagnostic imaging profile. Generic version."
 * category contains
     track 1..1 MS
 
-* category[discipline].coding.system = $sct (exactly)
-* category[discipline].coding.code = #363679005 (exactly)
+* category[discipline] = $sct#363679005
 
 * category[prescriptionType].coding.system = "https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-prescription-type" (exactly)
 * category[prescriptionType].coding.code = #diagnostic-imaging-appendix-82 (exactly)
@@ -49,9 +48,7 @@ Description: "The diagnostic imaging profile. Generic version."
 * category[track].coding.system = "https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-request-track" (exactly)
 * category[track] ^short = "Care setting track (inpatient, ambulatory, urgency)"
 * category[track] from be-vs-request-track (required)
-* category[discipline].coding.system = $sct (exactly)
-* category[discipline].coding.code = #363679005 (exactly)
-
+* category[discipline] = $sct#363679005
 * category[prescriptionType] = BeCSPrescriptionType#diagnostic-imaging-appendix-82 (exactly)
 
 * category[track] ^short = "Care setting track (inpatient, ambulatory, urgency)"
